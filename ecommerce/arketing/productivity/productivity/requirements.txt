@@ -1,0 +1,13 @@
+# AI-Business-Automation: Python requirements
+#
+# All tools currently use only the Python standard library, so there is
+# nothing to install with pip. Python 3.9 or newer is recommended.
+#
+# Optional AI mode (for every tool): set an Anthropic API key in your shell.
+#   macOS / Linux:  export ANTHROPIC_API_KEY="your-key"
+#   Windows (PowerShell):  $env:ANTHROPIC_API_KEY = "your-key"
+# Optionally choose the model with ANTHROPIC_MODEL (default: claude-sonnet-5-5).
+# Without a key, the tools run offline using built-in templates.
+#
+# If a future tool needs a third-party package, list it below, for example:
+# requests>=2.31
